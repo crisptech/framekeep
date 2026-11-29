@@ -1,4 +1,4 @@
-# FrameKeep - (C) 2025 Pure Tech
+# FrameKeep - (C) 2025 Crisp Tech
 # Licensed under the MIT License
 """Download the pinned FFmpeg build into ./ffmpeg.
 
@@ -12,7 +12,7 @@ Usage: python tools/fetch_ffmpeg.py [--force] [--zip PATH]
 import hashlib, io, os, shutil, sys, urllib.request, zipfile
 
 VERSION = "9.0.2-fk4"
-URL = f"https://github.com/puretechteam/framekeep/releases/download/ffmpeg-{VERSION}/framekeep-ffmpeg-{VERSION}-win64.zip"
+URL = f"https://github.com/crisptech/framekeep/releases/download/ffmpeg-{VERSION}/framekeep-ffmpeg-{VERSION}-win64.zip"
 SHA256 = "d77c871df55aa838d6f1f70acfad4b0de444ea7dee65ff25ac1e1d2a2df800da"
 DEST = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "ffmpeg")
 STAMP = os.path.join(DEST, "VERSION")

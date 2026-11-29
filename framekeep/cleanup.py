@@ -1,4 +1,4 @@
-# FrameKeep - (C) 2025 Pure Tech
+# FrameKeep - (C) 2025 Crisp Tech
 # Licensed under the MIT License
 """Storage: the "recordings are getting big" warning, and the optional deletion of old camera footage.
 

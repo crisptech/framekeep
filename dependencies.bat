@@ -4,7 +4,7 @@ REM FrameKeep Dependency Installer
 REM -------------------------------
 
 REM --- License / Source Notice ---
-echo FrameKeep - (C) 2025 Pure Tech
+echo FrameKeep - (C) 2025 Crisp Tech
 echo Licensed under the MIT License - see LICENSE file for details
 echo.
 

@@ -1,4 +1,4 @@
-# FrameKeep - (C) 2025 Pure Tech
+# FrameKeep - (C) 2025 Crisp Tech
 # Licensed under the MIT License
 """Motion detection on a camera's small analysis frames (engine.ANALYSIS_W x ANALYSIS_H RGB), and the per-day
 motion event log next to the camera's recordings.

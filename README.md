@@ -1,6 +1,6 @@
 # FrameKeep 3.1
 
-###### (C) 2025 Pure Tech. Licensed under the MIT License, see [LICENSE](LICENSE)
+###### (C) 2025 Crisp Tech. Licensed under the MIT License, see [LICENSE](LICENSE)
 
 **A low-power, tiny-file, non-invasive screen and camera recorder for all the moments you wish you had saved.**
 
@@ -40,7 +40,7 @@ tables (and how to reproduce them) are in [docs/perf](docs/perf/README.md).
   across files, the desktop and up to three cameras side by side in sync, motion marks, 0.25x to 16x, frame stepping
   and lossless clip export. Against ffplay on 8 test files it used less or equal CPU on all 8 (H.266 at 1080p: 52%
   of a core instead of 108%), less memory on 7 and seeked faster on 6. See [The FrameKeep player](#the-framekeep-player).
-- **A native tray icon.** Pure Tech's own tray shows motion and problems on the icon, has notifications with buttons
+- **A native tray icon.** Crisp Tech's own tray shows motion and problems on the icon, has notifications with buttons
   (Play on a motion alert) and a dark menu, and FrameKeep commits 16% less memory in the tray with it (19.0 MB
   instead of 22.6 MB).
 
@@ -442,10 +442,10 @@ None of it is stored next to your recordings.
 - **Python** (source version only) is the language FrameKeep is written in. The `.exe` has Python built in.
 - **CustomTkinter** draws the modern dark interface on top of Python's built-in tkinter. It's only loaded while the
   window is open; in the tray the app itself uses under 40 MB of RAM.
-- **puretech-tray** ([Pure Tech's own](https://github.com/puretechteam/puretech-tray), no dependencies) puts the
+- **puretech-tray** ([Crisp Tech's own](https://github.com/crisptech/puretech-tray), no dependencies) puts the
   icon in the system tray: the live status icon, the dark or light menu and notifications with buttons. It
   replaced pystray in 3.1.
-- **puretech-player** ([Pure Tech's own](https://github.com/puretechteam/puretech-player)) is the engine of the
+- **puretech-player** ([Crisp Tech's own](https://github.com/crisptech/puretech-player)) is the engine of the
   FrameKeep player: FFmpeg decodes, Direct3D 11 draws and Windows' audio API plays the sound. It replaced `ffplay`
   in 3.1.
 - **Pillow** draws the tray icon, the interface icons and the thumbnails.
@@ -469,6 +469,6 @@ FrameKeep's MIT License: FrameKeep runs it as a separate program, and `FrameKeep
 FFmpeg's own GPLv3 terms. See `ffmpeg/LICENSE` and `ffmpeg/BUILDINFO.txt` (exact configure line and library versions)
 after running `tools/fetch_ffmpeg.py`.
 
-Python packages: CustomTkinter (MIT), Pillow (MIT-CMU), puretech-tray and puretech-player (MIT, Pure Tech).
+Python packages: CustomTkinter (MIT), Pillow (MIT-CMU), puretech-tray and puretech-player (MIT, Crisp Tech).
 
 Icons are from Windows' built-in Segoe Fluent Icons / Segoe MDL2 Assets fonts.

@@ -1,4 +1,4 @@
-# FrameKeep - (C) 2025 Pure Tech
+# FrameKeep - (C) 2025 Crisp Tech
 # Licensed under the MIT License
 """Measure every preset on the user's own screen. Works only in AppData, never in the recordings folder."""
 

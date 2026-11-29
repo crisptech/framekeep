@@ -1,4 +1,4 @@
-# FrameKeep - (C) 2025 Pure Tech
+# FrameKeep - (C) 2025 Crisp Tech
 # Licensed under the MIT License
 """Camera sources: DirectShow devices (webcams, capture cards, phone webcam apps and their mics), listed through
 FFmpeg, and network cameras by URL (RTSP, or HTTP MJPEG). A network camera's password is kept encrypted with

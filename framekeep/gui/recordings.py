@@ -1,4 +1,4 @@
-# FrameKeep - (C) 2025 Pure Tech
+# FrameKeep - (C) 2025 Crisp Tech
 # Licensed under the MIT License
 """Read-only recordings browser, for desktop recordings and each camera. Deleting and moving files stays manual, in
 Explorer (only the optional camera cleanup in Settings ever deletes, and only old camera footage)."""

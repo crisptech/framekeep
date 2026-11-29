@@ -1,4 +1,4 @@
-# FrameKeep - (C) 2025 Pure Tech
+# FrameKeep - (C) 2025 Crisp Tech
 # Licensed under the MIT License
 """What cameras cost (dev tool, needs `pip install psutil` and a full FFmpeg on PATH).
 

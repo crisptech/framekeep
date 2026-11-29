@@ -1,4 +1,4 @@
-# FrameKeep - (C) 2025 Pure Tech
+# FrameKeep - (C) 2025 Crisp Tech
 # Licensed under the MIT License
 """Desktop audio: WASAPI loopback capture through ctypes, encoded by a small FFmpeg and muxed into the recording.
 

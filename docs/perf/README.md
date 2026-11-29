@@ -418,7 +418,7 @@ Compare the two columns with each other, not with the tables above. Raw data: [c
 
 ## Tray (new in 3.1)
 
-pystray was replaced by [puretech-tray](https://github.com/puretechteam/puretech-tray), Pure Tech's own tray in pure
+pystray was replaced by [puretech-tray](https://github.com/crisptech/puretech-tray), Crisp Tech's own tray in pure
 ctypes. Raw data: [tray.json](tray.json).
 
 **FrameKeep itself**, `tools/measure.py run --parts app`, same PC, the same Python 3.13 environment (no NumPy),
@@ -452,7 +452,7 @@ clicked.
 
 ## Player (new in 3.1)
 
-ffplay was replaced by the FrameKeep player, built on [puretech-player](https://github.com/puretechteam/puretech-player)
+ffplay was replaced by the FrameKeep player, built on [puretech-player](https://github.com/crisptech/puretech-player)
 (FFmpeg decodes, Direct3D 11 draws, WASAPI plays). Raw data: [player.json](player.json).
 
 Both players opened the same generated files (testsrc2 with a time code, sine sound, 70 s, a keyframe every 2 s) in a

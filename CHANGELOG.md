@@ -1,6 +1,11 @@
-FrameKeep - (C) 2025 Pure Tech
+FrameKeep - (C) 2025 Crisp Tech
 
 Licensed under the MIT License - see LICENSE file for details (v2.1.0 and earlier were released under GPLv3)
+
+Unreleased Changelog
+#
+Changed
+- Pure Tech is now Crisp Tech. The license, author details and about text name Crisp Tech, and links point to github.com/crisptech, where the project now lives (old links still forward).
 
 v3.1.1 Changelog (2026-10-31)
 #

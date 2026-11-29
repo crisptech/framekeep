@@ -1,4 +1,4 @@
-# FrameKeep - (C) 2025 Pure Tech
+# FrameKeep - (C) 2025 Crisp Tech
 # Licensed under the MIT License
 """What the player plays: the desktop and each camera as sources, a day of their chunks, layouts and clip names.
 No Tk here, so it can be tested on its own."""

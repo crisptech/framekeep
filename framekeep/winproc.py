@@ -1,4 +1,4 @@
-# FrameKeep - (C) 2025 Pure Tech
+# FrameKeep - (C) 2025 Crisp Tech
 # Licensed under the MIT License
 """Small Win32 process helpers: working-set trimming, total RAM, CPU/RAM readings and tying child processes to
 FrameKeep's lifetime."""

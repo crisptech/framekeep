@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# FrameKeep - (C) 2025 Pure Tech
+# FrameKeep - (C) 2025 Crisp Tech
 # Licensed under the MIT License
 #
 # Builds the minimal FFmpeg that FrameKeep ships: only the inputs, filters, codecs and containers FrameKeep

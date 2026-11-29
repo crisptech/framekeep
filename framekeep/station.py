@@ -1,4 +1,4 @@
-# FrameKeep - (C) 2025 Pure Tech
+# FrameKeep - (C) 2025 Crisp Tech
 # Licensed under the MIT License
 """The camera station: one CameraRecorder per enabled camera, each on its own thread with its own retries, so an
 unplugged webcam or a dropped network camera never touches the desktop recorder or the other cameras.

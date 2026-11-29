@@ -1,4 +1,4 @@
-# FrameKeep - (C) 2025 Pure Tech
+# FrameKeep - (C) 2025 Crisp Tech
 # Licensed under the MIT License
 # Builds a single portable FrameKeep.exe with FFmpeg inside:  pyinstaller framekeep.spec
 # FFmpeg comes from ./ffmpeg (tools/fetch_ffmpeg.py) unless FRAMEKEEP_FFMPEG_DIR points elsewhere. It is the minimal

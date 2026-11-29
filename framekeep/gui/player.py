@@ -1,4 +1,4 @@
-# FrameKeep - (C) 2025 Pure Tech
+# FrameKeep - (C) 2025 Crisp Tech
 # Licensed under the MIT License
 """The FrameKeep player: a day of desktop and camera recordings on one timeline, side by side, on the
 puretech-player engine (FFmpeg decoding, Direct3D drawing, WASAPI sound)."""
