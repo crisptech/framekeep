@@ -1,0 +1,33 @@
+name: Tests
+
+# Run the test suite on every push and pull request, so untested code
+# can no longer slip in between releases (tests previously only ran in
+# release.yml, on version tags).
+#
+# Windows-only for now: the suite exercises Win32 APIs (ctypes.WinDLL /
+# ctypes.windll via puretech-tray and framekeep.winproc, ddagrab capture,
+# Windows job objects), so it cannot even be collected on Linux. If the
+# suite ever becomes portable, add a Linux job to the matrix here.
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt pytest
+
+      - name: Test
+        run: python -m pytest -q
