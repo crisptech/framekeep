@@ -6,6 +6,7 @@ Unreleased Changelog
 #
 Changed
 - Pure Tech is now Crisp Tech. The license, author details and about text name Crisp Tech, and links point to github.com/crisptech, where the project now lives (old links still forward).
+- The tests now run on every push and pull request, on Python 3.10 and 3.13. Contributed by @zaytrillinaudio (https://github.com/zaytrillinaudio) in https://github.com/crisptech/framekeep/pull/3.
 
 v3.1.1 Changelog (2026-10-31)
 #
